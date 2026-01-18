@@ -1,8 +1,9 @@
-# React + Vite
+## Tentang Proyek
+Proyek ini merupakan hasil pengembangan dari **Skripsi Mahasiswa Program Studi Teknologi Informasi, Universitas Muhammadiyah Yogyakarta**. 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplikasi ini awalnya dirancang untuk kebutuhan penelitian tugas akhir, yang kemudian dikembangkan lebih lanjut untuk keperluan **Publikasi Ilmiah (Conference)**.
 
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Status Proyek
+* **Sumber Asal**: Skripsi Mahasiswa TI UMY.
+* **Tujuan Pengembangan**: Hilirisasi hasil penelitian mahasiswa ke ranah publikasi internasional/nasional.
+* **Fasilitator**: [Universitas Muhammadiyah Yogyakarta]
